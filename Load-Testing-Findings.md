@@ -11,6 +11,7 @@ Notes:
   cache and rrl table size both = 100000
   100000 distinct queries sent 50 times
   erratic (drop 0) used to create records
+  No rate limiting occurs during the test (0 packet loss).
 
   client packet.io c2.medium.x86 dnsperf
   server packet.io c2.medium.x86 coredns 1.4.0 + rrl (b1acdf7)
