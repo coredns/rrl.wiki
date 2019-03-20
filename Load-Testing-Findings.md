@@ -13,7 +13,7 @@ Notes:
   No rate limiting occurs during the test (0 packet loss).
 
   client packet.io c2.medium.x86 dnsperf
-  server packet.io c2.medium.x86 coredns 1.4.0 + rrl (b1acdf7)
+  server packet.io c2.medium.x86 coredns 1.4.0 + rrl (19459eb)
 ```
 
 
@@ -21,10 +21,12 @@ Notes:
 ```
              %CPU   RSIZE     QPS   Latency
 cache only    525  39968K  104857  0.000945
-cache + rrl   674  40408K  102575  0.000967   <- non-random eviction
+cache + rrl   674  40408K  102575  0.000967   <- safe (non-random) eviction
              +28%    +1%     -2%       +2%
-cache + rrl   674  40408K  102575  0.000967   <- random/first eviction
-             +28%    +1%     -2%       +2%
+cache + rrl   665  41500K  101896  0.000973   <- unsafe (random) eviction
+             +27%    +1%     -2%       +2%
+
+In comparing safe vs unsafe/random evictions methods, there was not a significant performance difference.
 
 Notes:
   cache and rrl table size both = 1000
