@@ -26,7 +26,8 @@ cache + rrl   674  40408K  102575  0.000967   <- safe (non-random) eviction
 cache + rrl   665  41500K  101896  0.000973   <- unsafe (random) eviction
              +27%    +1%     -2%       +2%
 
-In comparing safe vs unsafe/random evictions methods, there was not a significant performance difference.
+When comparing safe vs unsafe/random evictions methods, 
+there is not a significant performance difference.
 
 Notes:
   cache and rrl table size both = 1000
