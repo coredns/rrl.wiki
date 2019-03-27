@@ -1,6 +1,6 @@
 ## Test: Fill caches to capacity
-This test uses a very large RRL table, and fills it to capacity without causing evictions.
-Focus: Table memory usage.
+**Focus**: RRL table memory usage. This test uses a very large RRL table, and fills it to capacity without causing evictions.
+
 
 ```
              %CPU   RSIZE     QPS   Latency    rrl version
@@ -23,7 +23,7 @@ Notes:
 
 
 ## Test: Limited Table Space (high rate of eviction)
-This test uses a smaller RRL table, to test eviction performance.
+**Focus**: Eviction. This test uses a smaller RRL table, to test eviction performance.
 
 ```
              %CPU   RSIZE     QPS   Latency   rrl ver   rrl eviction
