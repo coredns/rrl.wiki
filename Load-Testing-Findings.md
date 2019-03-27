@@ -1,5 +1,6 @@
 ## Test: Fill caches to capacity
 This test uses a very large RRL table, and fills it to capacity without causing evictions.
+Focus: Table memory usage.
 
 ```
              %CPU   RSIZE     QPS   Latency    rrl version
